@@ -145,7 +145,7 @@ All other findings are warnings — document them in the session log and proceed
 ```json
 {
   "sub-skill": "context-engineering/startup",
-  "repo": "paruff/REPO_NAME",
+  "repo": "uFawkes/REPO_NAME",
   "branch": "main",
   "uncommitted_changes": 0,
   "missing_corpus_files": [],

@@ -112,7 +112,7 @@ echo ""
 echo "## Cross-repo links"
 echo ""
 
-if grep -q "github.com/paruff/fawkes" README.md 2>/dev/null; then
+if grep -qE "github.com/(uFawkes|paruff)/fawkes" README.md 2>/dev/null; then
   echo "✅ Link to fawkes present"
 else
   echo "❌ MISSING: Link to fawkes repo"

@@ -1,5 +1,5 @@
 ---
-repo: paruff/uFawkesAI
+repo: uFawkes/uFawkesAI
 suite: uFawkesAI
 stance_type: platform-engineering-template
 owner: Phil Ruff
@@ -10,7 +10,7 @@ review_cadence: quarterly
 
 # AI Stance — uFawkesAI
 
-This is the living AI stance for the `paruff/uFawkesAI` template repository. It is
+This is the living AI stance for the `uFawkes/uFawkesAI` template repository. It is
 the authoritative policy document. `docs/AI_POLICY.md` is an unfilled starting
 template for new repositories and is not policy for this one.
 

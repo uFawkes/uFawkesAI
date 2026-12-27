@@ -107,7 +107,7 @@ jobs:
           seam_paths="$seam_paths|scripts/(test-sdlc-seam-hooks|test-commit-matcher|test-harness-identity|check-harness-parity)\.sh"
           seam_paths="$seam_paths|package(-lock)?\.json|scripts/test-sdlc-seam\.sh|scripts/(test-)?board-mirror\.sh|\.sdlc-engine\.json|\.agents/schema/sdlc-seam)"
           if [ "$EVENT" = "pull_request" ] && \
-            ! git diff --name-only "origin/$BASE_REF...HEAD" | grep -qE "$seam_paths"; then
+            ! grep -qE "$seam_paths" < <(git diff --name-only "origin/$BASE_REF...HEAD"); then
             echo "run=false" >> "$GITHUB_OUTPUT"
           else
             echo "run=true" >> "$GITHUB_OUTPUT"
@@ -161,7 +161,7 @@ jobs:
           EVENT: ${{ github.event_name }}
         run: |
           if [ "$EVENT" = "pull_request" ] && \
-            ! git diff --name-only "origin/$BASE_REF...HEAD" | grep -qE '^(scripts/seam/|scripts/test-sdlc-seam\.sh|stryker\.config\.json)'; then
+            ! grep -qE '^(scripts/seam/|scripts/test-sdlc-seam\.sh|stryker\.config\.json)' < <(git diff --name-only "origin/$BASE_REF...HEAD"); then
             echo "run=false" >> "$GITHUB_OUTPUT"
           else
             echo "run=true" >> "$GITHUB_OUTPUT"
