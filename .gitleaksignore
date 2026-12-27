@@ -1,0 +1,3 @@
+# The public jwt.io example token, a fixture in the secret validator's self-test.
+8f4f3bd90f0b8ce01251a81892cc225038e3e62b:scripts/test-check-secret-detection.sh:generic-api-key:101
+d1c689eecfea52ed29faf45f877580e599fa3f14:scripts/test-check-secret-detection.sh:generic-api-key:101
