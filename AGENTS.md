@@ -51,14 +51,14 @@ Conventional Commits, `type(scope): description` (≤72 chars). Types: `feat`,
 
 ## 6. Workflow: board, gates, review
 
-- UI changes: read [DESIGN.md](https://github.com/paruff/uFawkes.dev/blob/main/DESIGN.md) first (tokens, components, do and don't)
+- UI changes: read [DESIGN.md](https://github.com/uFawkes/uFawkes.dev/blob/main/DESIGN.md) first (tokens, components, do and don't)
 - Reviewing a PR: apply REVIEW.md (what is Important, verification, validation, security)
 
 Status lives only on [Project #7](https://github.com/users/paruff/projects/7):
 no status labels, no ✅ in plans. Routing labels say who does the work, not its
 state. Work traces to `docs/ai-sdlc/<feature>/` intent → spec → plan; plans link
 issues, never list tasks. Statuses, Gate, lifecycle and owner decisions:
-[the board rules](https://github.com/paruff/uFawkes.dev/blob/main/docs/ai-sdlc/suite-release/plan.md#the-board-statuses-gates-and-moves).
+[the board rules](https://github.com/uFawkes/uFawkes.dev/blob/main/docs/ai-sdlc/suite-release/plan.md#the-board-statuses-gates-and-moves).
 
 ```bash
 # 1. Next item for an agent (label: the routing label you run as, claude-code or opencode)
