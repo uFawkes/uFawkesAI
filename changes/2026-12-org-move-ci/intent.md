@@ -1,10 +1,13 @@
 ---
 change: org-move-ci
-status: draft            # draft → accepted (Product Owner) | rejected
+status: accepted         # draft → accepted (Product Owner) | rejected
 author: ufawkes-bot@users.noreply.github.com
 origin: incident         # idea | ticket | incident | review
 ticket:                  # PROJ-123 if the project uses Jira
 created: 2026-12-27
+approved_by: philruff@macbookair.lan
+approved_at: 2026-12-27
+approved_sha: eb379eb
 ---
 # Intent: Point CI and the board mirror at the uFawkes organization
 
