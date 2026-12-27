@@ -1,7 +1,10 @@
 ---
 change: org-move-ci
-status: draft
+status: approved
 author: ufawkes-bot@users.noreply.github.com
+approved_by: philruff@macbookair.lan
+approved_at: 2026-12-27
+approved_sha: 06eefe6
 ---
 # Point CI and the board mirror at the uFawkes organization: spec
 
