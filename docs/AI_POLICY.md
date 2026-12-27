@@ -5,7 +5,7 @@
 >
 > **Status in this repository:** this is a **template, not policy**.
 >
-> The authoritative AI stance for `paruff/uFawkesAI` is **[`AI_STANCE.md`](../AI_STANCE.md)**
+> The authoritative AI stance for `uFawkes/uFawkesAI` is **[`AI_STANCE.md`](../AI_STANCE.md)**
 > at the repository root, maintained by the `ai-stance` skill and reviewed
 > quarterly. This file exists so that repositories copied from this template
 > have a starting point to fill in for themselves.

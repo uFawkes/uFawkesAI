@@ -3,10 +3,9 @@
     "agents-md"
   ],
   "commands": {
-    "build": "npm run build",
-    "format": "npm run format",
     "lint": "npm run lint",
-    "test": "npm test"
+    "test": "npm test",
+    "typecheck": "npm run typecheck"
   },
   "format_on_edit": {},
   "gates": {},
@@ -51,7 +50,7 @@
     "provider": "none"
   },
   "vcs": {
-    "default_branch": "feat/seam-morsadev-344",
+    "default_branch": "main",
     "provider": "github"
   },
   "version": 1
