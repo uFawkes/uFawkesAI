@@ -25,7 +25,6 @@ permissions:
   packages: read
 
 env:
-  REGISTRY: ghcr.io/paruff
   DIFFOCI_VERSION: v0.1.8
   DIFFOCI_SHA256_AMD64: 01e6b50c1568c9d61c758ef6da81869f2c26c852698d73dca961b3617effe949
   DIFFOCI_SHA256_ARM64: a14c868a59c988b5f19715563f10576589c82d37a08c0d3c39f4c1ac2b1fec4c
@@ -98,7 +97,11 @@ jobs:
         id: published
         run: |
           version="${TAG#image-}"; version="${version#v}"
-          ref="${REGISTRY}/${IMAGE}:${TAGPREFIX}${version}"
+          # Releases up to v3.2.0 were published under paruff.
+          for REGISTRY in ghcr.io/ufawkes ghcr.io/paruff; do
+            ref="${REGISTRY}/${IMAGE}:${TAGPREFIX}${version}"
+            docker buildx imagetools inspect "$ref" >/dev/null 2>&1 && break
+          done
           digest="$(docker buildx imagetools inspect "$ref" --raw \
             | jq -r --arg a "$ARCH" '.manifests[] | select(.platform.architecture == $a and .platform.os == "linux") | .digest')"
           [ -n "$digest" ] || { echo "::error::no linux/${ARCH} manifest in ${ref}"; exit 1; }
