@@ -5,8 +5,8 @@ An implementation of Anthropic's [AI-Native SDLC Playbook](https://claude.com/bl
 [Superpowers](https://github.com/obra/superpowers) skill suite. It ships as a template and as a signed devcontainer image
 (`fawkes-space`) with Claude Code, OpenCode, Codex and Gemini CLI installed.
 
-[![CI](https://github.com/paruff/uFawkesAI/actions/workflows/ci-quality.yml/badge.svg?branch=main)](https://github.com/paruff/uFawkesAI/actions/workflows/ci-quality.yml)
-[![Release](https://img.shields.io/github/v/release/paruff/uFawkesAI?style=flat-square)](https://github.com/paruff/uFawkesAI/releases/latest)
+[![CI](https://github.com/uFawkes/uFawkesAI/actions/workflows/ci-quality.yml/badge.svg?branch=main)](https://github.com/uFawkes/uFawkesAI/actions/workflows/ci-quality.yml)
+[![Release](https://img.shields.io/github/v/release/uFawkes/uFawkesAI?style=flat-square)](https://github.com/uFawkes/uFawkesAI/releases/latest)
 [![MIT License](https://img.shields.io/badge/License-MIT-2EA44F?style=flat-square)](./LICENSE)
 
 ## What you get
@@ -91,8 +91,8 @@ Claude Code, OpenCode, Codex, Gemini CLI, GitHub Copilot, Cursor, and anything e
 
 ## Related repositories
 
-[uFawkesPipe](https://github.com/paruff/uFawkesPipe) (CI/CD pipeline) and
-[uFawkesObs](https://github.com/paruff/uFawkesObs) (observability and DORA dashboards).
+[uFawkesPipe](https://github.com/uFawkes/uFawkesPipe) (CI/CD pipeline) and
+[uFawkesObs](https://github.com/uFawkes/uFawkesObs) (observability and DORA dashboards).
 See `docs/UFAWKES_INTEGRATION.md`.
 
 ## Contributing
