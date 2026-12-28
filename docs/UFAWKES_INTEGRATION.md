@@ -103,7 +103,7 @@ uFawkesPipe's pipeline contract was called `deliveryd` (file `.deliveryd.yml`);
 it is now `.fawkespipe.yml`, and `.deliveryd.yml` support ended 2026-06-14.
 This repo runs the contract's gates as the CI Quality Gate (reusable workflows
 vendored from uFawkesPipe), and the delivery events above are emitted on that
-path. Use the contract (<https://github.com/paruff/uFawkesPipe>) alongside this template's Golden Path:
+path. Use the contract (<https://github.com/uFawkes/uFawkesPipe>) alongside this template's Golden Path:
 
 1. Produce a reviewable PR using `docs/GOLDEN_PATH.md`
 2. Let CI gates validate small-batch quality constraints

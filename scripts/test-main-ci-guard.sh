@@ -19,7 +19,7 @@ inputs = job.get("with", {})
 perms = wf.get("permissions", {})
 checks = [
     ("calls Pipe's reusable-main-ci-guard pinned by 40-hex SHA",
-     bool(re.match(r"^paruff/uFawkesPipe/\.github/workflows/reusable-main-ci-guard\.yml@[0-9a-f]{40}$", job.get("uses", "")))),
+     bool(re.match(r"^uFawkes/uFawkesPipe/\.github/workflows/reusable-main-ci-guard\.yml@[0-9a-f]{40}$", job.get("uses", "")))),
     ("guards the ci-quality.yml workflow", inputs.get("workflow-id") == "ci-quality.yml"),
     ("judges main's HEAD", inputs.get("judge-head") is True),
     ("falls back to the ✅ CI Complete check run", inputs.get("fallback-check-name") == "✅ CI Complete"),
