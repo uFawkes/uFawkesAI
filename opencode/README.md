@@ -1,6 +1,6 @@
 # opencode/ — versioned opencode configuration (single source of truth)
 
-This directory (in **paruff/uFawkesAI**, moved from learn-languages) is the **canonical** global opencode configuration for every uFawkes-suite repo and the
+This directory (in **uFawkes/uFawkesAI**, moved from learn-languages) is the **canonical** global opencode configuration for every uFawkes-suite repo and the
 machine it runs on.
 
 ## Where it gets installed

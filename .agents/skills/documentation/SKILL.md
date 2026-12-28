@@ -51,16 +51,16 @@ Every uFawkes\* repo README "Suite Context" section must contain:
 
 This repo is part of the [uFawkes platform suite](https://ufawkes.dev).
 
-| Repo                                                 | Purpose                                                   |
-| ---------------------------------------------------- | --------------------------------------------------------- |
-| [fawkes](https://github.com/paruff/fawkes)           | Core IDP — orchestrates the full platform                 |
-| [uFawkesObs](https://github.com/paruff/uFawkesObs)   | Observability substrate (OTel, Prometheus, Grafana, Loki) |
-| [uFawkesPipe](https://github.com/paruff/uFawkesPipe) | Lightweight CI/CD (Woodpecker + Portainer)                |
-| [uFawkesDevX](https://github.com/paruff/uFawkesDevX) | Developer experience (CDE, golden paths)                  |
-| [uFawkesAI](https://github.com/paruff/uFawkesAI)     | AI agent and skill suite                                  |
-| [uFawkes.dev](https://ufawkes.dev)                   | Documentation and learning (Dojo)                         |
+| Repo                                                  | Purpose                                                   |
+| ----------------------------------------------------- | --------------------------------------------------------- |
+| [fawkes](https://github.com/uFawkes/fawkes)           | Core IDP — orchestrates the full platform                 |
+| [uFawkesObs](https://github.com/uFawkes/uFawkesObs)   | Observability substrate (OTel, Prometheus, Grafana, Loki) |
+| [uFawkesPipe](https://github.com/uFawkes/uFawkesPipe) | Lightweight CI/CD (Woodpecker + Portainer)                |
+| [uFawkesDevX](https://github.com/uFawkes/uFawkesDevX) | Developer experience (CDE, golden paths)                  |
+| [uFawkesAI](https://github.com/uFawkes/uFawkesAI)     | AI agent and skill suite                                  |
+| [uFawkes.dev](https://ufawkes.dev)                    | Documentation and learning (Dojo)                         |
 
-**Roadmap:** [fawkes/ROADMAP.md](https://github.com/paruff/fawkes/blob/main/ROADMAP.md)
+**Roadmap:** [fawkes/ROADMAP.md](https://github.com/uFawkes/fawkes/blob/main/ROADMAP.md)
 ```
 
 ## Required Files Beyond README
@@ -139,7 +139,7 @@ When running a documentation audit on a repo, produce:
 ```json
 {
   "skill": "documentation",
-  "repo": "paruff/REPO_NAME",
+  "repo": "uFawkes/REPO_NAME",
   "audit_date": "YYYY-MM-DD",
   "release_ready": false,
   "readme": {

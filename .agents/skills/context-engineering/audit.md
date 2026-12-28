@@ -145,7 +145,7 @@ For each repo below "AI-ready":
 ```bash
 # Generate issues for each gap found
 gh issue create \
-  --repo paruff/REPO_NAME \
+  --repo uFawkes/REPO_NAME \
   --title "docs: add missing corpus files for AI-accessible context" \
   --body "## Context Engineering Audit Gap
 

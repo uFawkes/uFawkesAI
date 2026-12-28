@@ -1,18 +1,18 @@
 #!/usr/bin/env bash
-# Mirror a change's gate state onto its Project #7 item (seam R7, D3). Board-only writes, idempotent.
+# Mirror a change's gate state onto its Project #1 item (seam R7, D3). Board-only writes, idempotent.
 # usage: board-mirror.sh <status.json> <issue-number> [--pr-open|--merged]
 #   plan approved           -> Status "Ready for agent"
 #   first unapproved gate   -> Status "Needs human", Gate <stage>
 #   --pr-open               -> Status "Needs human", Gate "PR review" (wins over the above)
 #   --merged                -> Status "Done", Gate cleared; a goal issue (title starts "goal(") is left to a human
-# Env: GH (gh binary, tests stub it), PROJECT (default 7), OWNER (default paruff). Auth comes from the gh CLI environment.
+# Env: GH (gh binary, tests stub it), PROJECT (default 1), OWNER (default uFawkes). Auth comes from the gh CLI environment.
 set -euo pipefail
 status_json="${1:?usage: board-mirror.sh <status.json> <issue-number> [--pr-open]}"
 issue="${2:?issue number required}"
 pr_open=0 merged=0
 [ "${3:-}" = "--pr-open" ] && pr_open=1
 [ "${3:-}" = "--merged" ] && merged=1
-gh="${GH:-gh}" project="${PROJECT:-7}" owner="${OWNER:-paruff}"
+gh="${GH:-gh}" project="${PROJECT:-1}" owner="${OWNER:-uFawkes}"
 
 if [ "$merged" -eq 1 ]; then
   case "$("$gh" issue view "$issue" --json title --jq .title)" in

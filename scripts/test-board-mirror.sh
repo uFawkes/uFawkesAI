@@ -48,6 +48,8 @@ edits() { grep -c item-edit "$t/calls" || true; }
 reset
 st approved approved approved
 run && [ "$(cur)" = "Ready for agent|" ] && expect "plan approved -> Ready for agent" ok || expect "plan approved -> Ready for agent" bad "$(cur)"
+grep -q '^project item-list 1 --owner uFawkes ' "$t/calls" && expect "defaults to the organization's project 1" ok || expect "default project" bad "$(head -1 "$t/calls")"
+(export PROJECT=9 OWNER=someone && run) && grep -q '^project item-list 9 --owner someone ' "$t/calls" && expect "PROJECT and OWNER override the defaults" ok || expect "override" bad "$(tail -1 "$t/calls")"
 n="$(edits)"
 run && [ "$(edits)" = "$n" ] && expect "second run makes no edits" ok || expect "second run makes no edits" bad "edits $n -> $(edits)"
 
