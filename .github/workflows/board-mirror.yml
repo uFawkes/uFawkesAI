@@ -1,6 +1,6 @@
 name: Board Mirror
 
-# Mirrors a change's gate state onto its Project #7 item (seam R7). Writes to the board only.
+# Mirrors a change's gate state onto its Project #1 item (seam R7). Writes to the board only.
 # Logic: scripts/board-mirror.sh. The issue is `issue:` in the change's intent.md front matter.
 
 on:
@@ -24,7 +24,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
-      # A user-owned Project v2 needs a PAT with `project` scope; GITHUB_TOKEN is only a fallback.
+      # An organization Project v2 needs a PAT with `project` scope; GITHUB_TOKEN is only a fallback.
       GH_TOKEN: ${{ secrets.BOARD_TOKEN || github.token }}
       BRANCH: ${{ github.event.pull_request.head.ref || github.ref_name }}
       MERGED: ${{ github.event.pull_request.merged }}

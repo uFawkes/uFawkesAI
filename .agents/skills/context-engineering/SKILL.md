@@ -106,7 +106,7 @@ Emit these telemetry spans (integrates with `agent-observability` skill):
 ```json
 {
   "skill": "context-engineering",
-  "repo": "paruff/REPO_NAME",
+  "repo": "uFawkes/REPO_NAME",
   "corpus_current": true,
   "last_built": "2026-06-16T08:00:00Z",
   "hours_stale": 2,

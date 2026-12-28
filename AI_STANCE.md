@@ -1,21 +1,21 @@
 ---
-repo: paruff/uFawkesAI
+repo: uFawkes/uFawkesAI
 suite: uFawkesAI
 stance_type: platform-engineering-template
 owner: Phil Ruff
-last_reviewed: 2026-09-27
-next_review_due: 2026-12-27
+last_reviewed: 2026-12-28
+next_review_due: 2027-03-28
 review_cadence: quarterly
 ---
 
 # AI Stance — uFawkesAI
 
-This is the living AI stance for the `paruff/uFawkesAI` template repository. It is
+This is the living AI stance for the `uFawkes/uFawkesAI` template repository. It is
 the authoritative policy document. `docs/AI_POLICY.md` is an unfilled starting
 template for new repositories and is not policy for this one.
 
-**Last reviewed:** 2026-10-08
-**Next review due:** 2026-12-27 (quarterly)
+**Last reviewed:** 2026-12-28
+**Next review due:** 2027-03-28 (quarterly)
 
 ---
 
@@ -38,18 +38,17 @@ AI use here is backed by repository infrastructure, not convention:
 - `AGENTS.md` is the single always-loaded policy source, symlinked to
   `CLAUDE.md`, `.cursorrules`, `.cursor/rules/AGENTS.md`, and
   `.github/copilot-instructions.md`.
-- Four execution-boundary agents, nine stage skills, three workflows, and nine
+- Four execution-boundary agents, eight skills, three workflows, and twelve
   commands are defined under `.agents/`.
-- The `ai-stance` and `ai-policy-lifecycle` skills own this document and its
-  quarterly review.
+- The `ai-stance` skill owns this document and its quarterly review.
 - **Feedback and escalation:** raise a stance question or a suspected
-  Prohibited-item violation as a GitHub issue on this repo, tagged
-  `ai-stance`. The stance is only as good as its ability to be corrected, so
+  Prohibited-item violation as a GitHub issue on this repo, with "AI stance"
+  in the title. The stance is only as good as its ability to be corrected, so
   a disagreement with it is a valid reason to open an issue rather than work
   around it silently. A Prohibited-item violation is also a CI concern: report
   it on the PR.
 - A pre-commit hook suite runs on every commit, including gitleaks and
-  detect-secrets.
+  a private-key check.
 - Contract assertions in `.agents/assertions/` validate agent reports.
 
 Enforcement that actually exists today, verified against `.github/workflows/`:
@@ -61,7 +60,8 @@ Enforcement that actually exists today, verified against `.github/workflows/`:
 | Repo-wide secret scan            | `secret-scan.yml`      | gitleaks, exits non-zero on a finding          |
 | Dependency review                 | `dependency-review.yml` | gates newly introduced vulnerable or unlicensed deps |
 | Merge to `main`                   | `main-ci-guard.yml`    | blocks until `ci-quality` passes               |
-| Container CVEs                    | `build-cde-space-image.yml` | Trivy writes to the job summary only — advisory |
+| Container CVEs                    | `build-cde-space-image.yml` | Trivy fails scheduled runs and release tags on a finding in what this repo controls; on pull requests it only reports |
+| Review by an AI agent             | `agent-review.yml`     | Claude Code comments on pull requests when its API key is set — advisory |
 | Static analysis (SAST)            | `agent-ci.yml`         | Semgrep `p/ci`, `p/typescript`, `p/secrets`, exits non-zero on a finding |
 
 Anything not in that table is a reporting target, not a gate. Recording a
@@ -71,17 +71,16 @@ finding in a report does not enforce anything on its own.
 
 | Tool             | Version / status                                                | Purpose                                     |
 | ---------------- | --------------------------------------------------------------- | ------------------------------------------- |
-| opencode         | 1.18.32 (pinned by the multi-harness smoke test)                 | Primary agentic development tool           |
-| Claude Code      | 2.1.293 (pinned in `.devcontainer/Dockerfile`)                   | Skill authoring, code review, content      |
+| opencode         | 2.6.5 (pinned in `images/devsecops/tools.lock.json`)                 | Primary agentic development tool           |
+| Claude Code      | 2.1.308 (pinned in `.devcontainer/Dockerfile`)                   | Skill authoring, code review, content      |
 | Claude Code for VS Code | current (`anthropic.claude-code`, devcontainer extension)  | Claude Code in the editor; same CLI and settings |
 | OpenCode for VS Code | current (`sst-dev.opencode`, devcontainer extension)          | Opens the baked-in OpenCode from the editor |
-| Codex CLI        | 0.162.1 (pinned in `images/devsecops/node-ai`)                  | Compatibility harness (reads `AGENTS.md`)   |
-| Gemini CLI       | 0.63.0 (pinned in `images/devsecops/node-ai`)                   | Compatibility harness (reads `GEMINI.md`)   |
-| qmd              | 2.8.3 (pinned in `images/devsecops/node-ai`)                    | Local markdown search + MCP server; small local models only (no data leaves the machine) |
+| Codex CLI        | 0.177.3 (pinned in `images/devsecops/node-ai`)                  | Compatibility harness (reads `AGENTS.md`)   |
+| Gemini CLI       | 0.73.0 (pinned in `images/devsecops/node-ai`)                   | Compatibility harness (reads `GEMINI.md`)   |
+| qmd              | 2.9.0 (pinned in `images/devsecops/node-ai`)                    | Local markdown search + MCP server; small local models only (no data leaves the machine) |
 | Semgrep          | 1.178.0 (pinned in `agent-ci.yml`, run via pipx)                | Static analysis in CI, blocks on a finding  |
 | Stryker          | 10.1.1 (pinned in `package.json`)                               | Mutation testing of `scripts/seam/` in CI   |
-| Superpowers      | 7.0.0 skills (pinned in `images/devsecops/tools.lock.json`)     | Development methodology for all harnesses   |
-| Flux agent skills | 0.3.0 (pinned in `images/devsecops/tools.lock.json`)           | GitOps knowledge, repo audit, cluster debug |
+| Superpowers      | 7.1.0 skills (pinned in `images/devsecops/tools.lock.json`)     | Development methodology for all harnesses   |
 | Claude model     | not pinned in this repository; selected per session             | Reasoning backend                           |
 | GitHub Copilot   | current                                                          | IDE code completion                         |
 

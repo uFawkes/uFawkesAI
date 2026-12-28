@@ -1,9 +1,9 @@
 name: Decision for the owner
-description: 'A question only the owner can answer. Goes to "Needs human" on Project #7.'
+description: 'A question only the owner can answer. Goes to "Needs human" on Project #1.'
 title: "Decision: "
 labels: ["question"]
 assignees: ["paruff"]
-projects: ["paruff/7"]
+projects: ["uFawkes/1"]
 body:
   - type: textarea
     id: question
