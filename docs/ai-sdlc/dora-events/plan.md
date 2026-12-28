@@ -67,6 +67,7 @@ the six older copies (#288). #289 added the suite's CI invariants; PI-8 is
 
 AC-03 changes with REQ-005: the schema is uFawkesObs's file at a named
 release, so the test fails when the two differ. The suite checks the same
-thing from outside (AC-SUITE-04, paruff/uFawkes.dev#232).
+thing from outside (AC-SUITE-04, paruff/uFawkes.dev#232). The copy is at
+uFawkesObs v1.1.0, which added the optional `deployment_intent`.
 
 Prerequisites for local verification: `bash`, `jq`, `python3` (stdlib only — no `pip install` needed). The embedded validator uses only `datetime`, `json`, `re`, `sys`, `urllib.parse`.

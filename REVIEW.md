@@ -52,7 +52,7 @@ approve, request changes through the API, or merge.
 ### Board
 
 Author: before review, move the issue to _Needs human_ with Gate
-`PR review` on [Project #7](https://github.com/users/paruff/projects/7). Any
+`PR review` on [Project #1](https://github.com/orgs/uFawkes/projects/1). Any
 Critical or Important open: the author moves it back to _In Progress_. Clean:
 it stays for the owner, who merges (the board sets _Done_). This repo's
 checks: `make validate`.
