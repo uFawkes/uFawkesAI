@@ -26,4 +26,4 @@ The loop requires these Superpowers skills (`.agents/agents/*.md` name them per 
 - **OpenCode:** the `plugin` array in `opencode.json` pins `superpowers@git+https://github.com/obra/superpowers.git#v7.0.0`. `scripts/check-harness-parity.sh` fails if it is unpinned. Bump both together.
 
 ## Board mirror (seam R7)
-`.github/workflows/board-mirror.yml` sets the Project #7 Status/Gate of the issue named by `issue:` in a change's `intent.md` front matter. Needs a repo secret `BOARD_TOKEN` (a PAT with `project` scope; `GITHUB_TOKEN` cannot write a user-owned project).
+`.github/workflows/board-mirror.yml` sets the Project #1 Status/Gate of the issue named by `issue:` in a change's `intent.md` front matter. Needs a repo secret `BOARD_TOKEN` (a PAT with `project` scope; `GITHUB_TOKEN` cannot write an organization project).

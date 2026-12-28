@@ -31,8 +31,8 @@ created with "Use this template".
 The other suite repos inherit its conventions (the `intent → spec → plan`
 chain, pre-commit and Pre-flight checks) and pin its image by digest. Release
 order, acceptance criteria and status live in the
-[suite release plan](https://github.com/paruff/uFawkes.dev/tree/main/docs/ai-sdlc/suite-release)
-and on [Project #7](https://github.com/users/paruff/projects/7), not here.
+[suite release plan](https://github.com/uFawkes/uFawkes.dev/tree/main/docs/ai-sdlc/suite-release)
+and on [Project #1](https://github.com/orgs/uFawkes/projects/1), not here.
 
 ## What "done" means here
 

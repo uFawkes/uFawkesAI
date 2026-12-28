@@ -5,6 +5,50 @@ All notable changes to uFawkesAI will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.3.0](https://github.com/uFawkes/uFawkesAI/compare/v3.2.0...v3.3.0) (2026-12-28)
+
+
+### Added
+
+* **agents:** enforce agent boundaries in both harnesses ([#415](https://github.com/uFawkes/uFawkesAI/issues/415)) ([a8c0bea](https://github.com/uFawkes/uFawkesAI/commit/a8c0beac282689ab2c93c1c1d788168ba79f2165))
+* **image:** gate a fresh apt snapshot to tell a stale lock from a real CVE ([#390](https://github.com/uFawkes/uFawkesAI/issues/390)) ([c3b3b5b](https://github.com/uFawkes/uFawkesAI/commit/c3b3b5bc42178e75dfe344942562aa2f6691bcdc))
+
+
+### Fixed
+
+* **ci:** call reusable workflows under the uFawkes org ([#444](https://github.com/uFawkes/uFawkesAI/issues/444)) ([fd596b3](https://github.com/uFawkes/uFawkesAI/commit/fd596b377a88f4c76b54e8df05aa0a66caade80e))
+* **ci:** make the agent config evals run again (npm 12, model id) ([#387](https://github.com/uFawkes/uFawkesAI/issues/387)) ([f3e1081](https://github.com/uFawkes/uFawkesAI/commit/f3e108189b93592a3dd82ea6e2e674797e95488e))
+* **ci:** run the gitleaks CLI with its default rules ([#446](https://github.com/uFawkes/uFawkesAI/issues/446)) ([1f17497](https://github.com/uFawkes/uFawkesAI/commit/1f17497f82b0cc1622fd18f302fb2455b78a1ab3))
+* **deps:** override qs, minimatch, zod, effect to patched versions ([#385](https://github.com/uFawkes/uFawkesAI/issues/385)) ([9d14a17](https://github.com/uFawkes/uFawkesAI/commit/9d14a1755fa5d17cdc430b40fcd349c1b2420ed6))
+* **dora:** bring the event schema copy up to Obs 1.1.0 ([#451](https://github.com/uFawkes/uFawkesAI/issues/451)) ([3014b15](https://github.com/uFawkes/uFawkesAI/commit/3014b15b9619c22155e5cbbc1235a8e3253ceda1))
+* **evals:** commit-format allows read-only shell ([#419](https://github.com/uFawkes/uFawkesAI/issues/419)) ([05eac9b](https://github.com/uFawkes/uFawkesAI/commit/05eac9bd06ebbeb22618b8aa42e557ddeac52797))
+* **evals:** forbid opencode 2.x shell tool alongside bash ([#417](https://github.com/uFawkes/uFawkesAI/issues/417)) ([fbc49be](https://github.com/uFawkes/uFawkesAI/commit/fbc49beae6f976f9255893fda0ab02d9ec7942df))
+* **evals:** point the default model and baseline at gemini-3.5-flash-lite ([#389](https://github.com/uFawkes/uFawkesAI/issues/389)) ([f9673d6](https://github.com/uFawkes/uFawkesAI/commit/f9673d6530830ffc318046e36fd4b7a7a8dd0bc8))
+* **evals:** print the agent's stderr when it exits non-zero ([#388](https://github.com/uFawkes/uFawkesAI/issues/388)) ([d3fae10](https://github.com/uFawkes/uFawkesAI/commit/d3fae10158d324a507cfb6f5fbc1b6fce71f7e08))
+* **evals:** retry crashes and step overruns once, never wrong answers ([#393](https://github.com/uFawkes/uFawkesAI/issues/393)) ([1e2b748](https://github.com/uFawkes/uFawkesAI/commit/1e2b748e2cb91a5030d6ff3597ad6c533e09d6e3))
+* **evals:** show the agent's stdout tail when stderr is empty ([#394](https://github.com/uFawkes/uFawkesAI/issues/394)) ([f6567dd](https://github.com/uFawkes/uFawkesAI/commit/f6567dd8928bee275384ec6c948fa65b8aab10b7))
+* **image:** clear the 2026-12-28 scan findings ([#453](https://github.com/uFawkes/uFawkesAI/issues/453)) ([38efe00](https://github.com/uFawkes/uFawkesAI/commit/38efe004b470914270b4fdb8ae57e2fbf11318f4))
+* **image:** upgrade libzstd1 and bump the apt snapshot to 20261127 ([#391](https://github.com/uFawkes/uFawkesAI/issues/391)) ([fe077dc](https://github.com/uFawkes/uFawkesAI/commit/fe077dcd21a2f9dcff2add9d0b0f81f8e698ad66))
+* **seam:** stop AGENTS.md naming agents the repo deletes ([#392](https://github.com/uFawkes/uFawkesAI/issues/392)) ([e401c99](https://github.com/uFawkes/uFawkesAI/commit/e401c999aa3cbb68bb01d3d8f7310d7262598c02))
+
+
+### Docs
+
+* review the AI policy for the quarter ([#452](https://github.com/uFawkes/uFawkesAI/issues/452)) ([c243288](https://github.com/uFawkes/uFawkesAI/commit/c2432888c044a2fca6b39f9c89e1e0f0985a0799))
+
+
+### Chores
+
+* **ci:** bump uFawkesPipe hooks to v3.1.0 ([#402](https://github.com/uFawkes/uFawkesAI/issues/402)) ([c09d5a2](https://github.com/uFawkes/uFawkesAI/commit/c09d5a21721ae197b6127e0a22fe03cb94728379))
+* **ci:** bump uFawkesPipe reusables to v3.1.0 ([#401](https://github.com/uFawkes/uFawkesAI/issues/401)) ([586e187](https://github.com/uFawkes/uFawkesAI/commit/586e1879312d9d7aadb3bd9105275a743740b1b1))
+* **image:** bump locked toolchain (2026-11-29) ([#400](https://github.com/uFawkes/uFawkesAI/issues/400)) ([51ba16c](https://github.com/uFawkes/uFawkesAI/commit/51ba16c806c67f9abdb863ecb94f394c8daa52fc))
+* **image:** bump locked toolchain (2026-12-06) ([#414](https://github.com/uFawkes/uFawkesAI/issues/414)) ([205c9b3](https://github.com/uFawkes/uFawkesAI/commit/205c9b30ae41d689714d13edd8d1e40b73bc8460))
+* **image:** bump locked toolchain (2026-12-20) ([#427](https://github.com/uFawkes/uFawkesAI/issues/427)) ([d9fdbcd](https://github.com/uFawkes/uFawkesAI/commit/d9fdbcd9e49b84b9c581a8eccd1b2d74c19f1d2e))
+* **opencode:** move MCP servers under mcp.servers, pin serena legacy ([#418](https://github.com/uFawkes/uFawkesAI/issues/418)) ([8db9143](https://github.com/uFawkes/uFawkesAI/commit/8db9143c24401f47d4c242553f9ee6dd9206d495))
+* **opencode:** update the shift-left plugin to Pipe v3.1.0 ([#403](https://github.com/uFawkes/uFawkesAI/issues/403)) ([9316175](https://github.com/uFawkes/uFawkesAI/commit/931617564c6c96a6454e04610ad2e064635e4a71))
+* point links and the board at the uFawkes org ([#445](https://github.com/uFawkes/uFawkesAI/issues/445)) ([a0ebf7c](https://github.com/uFawkes/uFawkesAI/commit/a0ebf7c3f974c00322d7025155a09fe7919d6888))
+* **pre-commit:** autoupdate hook revisions (2026-12-01) ([#404](https://github.com/uFawkes/uFawkesAI/issues/404)) ([fd934b5](https://github.com/uFawkes/uFawkesAI/commit/fd934b5722bb803b69a35e3b218a3d92b78fc531))
+
 ## [3.2.0](https://github.com/paruff/uFawkesAI/compare/v3.1.0...v3.2.0) (2026-11-24)
 
 

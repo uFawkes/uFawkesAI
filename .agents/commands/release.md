@@ -30,7 +30,7 @@ deliberately (`/release`) rather than selected by skill relevance.
 - [ ] Infra changes only: deployment readiness confirmed by the human releaser — no `delivery` agent or skill exists in this repository, so this is a human check by design
 - [ ] CHANGELOG.md exists in the target repo
 - [ ] `gh` CLI authenticated: `gh auth status`
-- [ ] Target repo and version confirmed: `REPO=paruff/REPO_NAME`, `VERSION=v0.x.y`
+- [ ] Target repo and version confirmed: `REPO=uFawkes/REPO_NAME`, `VERSION=v0.x.y`
 
 ---
 
@@ -76,16 +76,16 @@ When in doubt, PATCH. Never hold a PATCH for a MINOR.
 
 ```bash
 # List open issues, check for blockers
-gh issue list --repo paruff/REPO_NAME --state open \
+gh issue list --repo uFawkes/REPO_NAME --state open \
   --json number,title,labels \
   --jq '.[] | "\(.number): \(.title) [\(.labels[].name // "unlabeled")]"'
 
 # Label blockers — STOP if any found, resolve first
-gh issue edit ISSUE_NUMBER --repo paruff/REPO_NAME --add-label "release-blocker"
+gh issue edit ISSUE_NUMBER --repo uFawkes/REPO_NAME --add-label "release-blocker"
 
 # Label future work
-gh issue edit ISSUE_NUMBER --repo paruff/REPO_NAME --add-label "v0.2"
-gh issue edit ISSUE_NUMBER --repo paruff/REPO_NAME --add-label "later"
+gh issue edit ISSUE_NUMBER --repo uFawkes/REPO_NAME --add-label "v0.2"
+gh issue edit ISSUE_NUMBER --repo uFawkes/REPO_NAME --add-label "later"
 ```
 
 **Gate:** If any `release-blocker` issues remain open, do not proceed. Resolve or
@@ -119,7 +119,7 @@ grep -q "\[Add contribution" CONTRIBUTING.md && \
 ### Phase 3 — Tag and publish (10 min)
 
 ```bash
-export REPO="paruff/REPO_NAME"
+export REPO="uFawkes/REPO_NAME"
 export VERSION="v0.x.y"
 export SUMMARY="one-line summary of this release"
 
@@ -239,13 +239,13 @@ Missing three in a row signals a planning problem — file an issue.
 ```json
 {
   "skill": "release",
-  "repo": "paruff/REPO_NAME",
+  "repo": "uFawkes/REPO_NAME",
   "version": "v0.x.y",
   "summary": "string",
   "blockers_resolved": true,
   "changelog_updated": true,
   "tag_pushed": true,
-  "github_release_url": "https://github.com/paruff/REPO/releases/tag/v0.x.y",
+  "github_release_url": "https://github.com/uFawkes/REPO/releases/tag/v0.x.y",
   "devto_draft_path": "drafts/devto-YYYY-MM-DD.md",
   "linkedin_draft_path": "drafts/linkedin-YYYY-MM-DD.md",
   "ufawkes_dev_updated": true,
@@ -269,12 +269,12 @@ This cross-agent handoff is this agent's own responsibility, not the skill's.
 {
   "agent": "release",
   "status": "complete | blocked | partial",
-  "repo": "paruff/REPO_NAME",
+  "repo": "uFawkes/REPO_NAME",
   "version": "v0.x.y",
   "blockers_found": 0,
   "changelog_updated": true,
   "tag_pushed": true,
-  "github_release_url": "https://github.com/paruff/REPO/releases/tag/v0.x.y",
+  "github_release_url": "https://github.com/uFawkes/REPO/releases/tag/v0.x.y",
   "devto_draft": "path/to/draft.md",
   "linkedin_draft": "path/to/linkedin-draft.md",
   "ufawkes_dev_updated": true,
@@ -295,12 +295,12 @@ This cross-agent handoff is this agent's own responsibility, not the skill's.
 {
   "agent": "release",
   "status": "complete | blocked | partial",
-  "repo": "paruff/REPO_NAME",
+  "repo": "uFawkes/REPO_NAME",
   "version": "v0.x.y",
   "blockers_found": 0,
   "changelog_updated": true,
   "tag_pushed": true,
-  "github_release_url": "https://github.com/paruff/REPO/releases/tag/v0.x.y",
+  "github_release_url": "https://github.com/uFawkes/REPO/releases/tag/v0.x.y",
   "devto_draft": "path/to/draft.md",
   "linkedin_draft": "path/to/linkedin-draft.md",
   "ufawkes_dev_updated": true,
