@@ -1,8 +1,9 @@
 # The one workflow for the uFawkes CDE Space images (fawkes-core, and the ai
 # base published as fawkes-space:base-<version>) and the shared devcontainer
-# (ghcr.io/paruff/fawkes-space,
+# (ghcr.io/ufawkes/fawkes-space,
 # the image the v2 contract covers; spec in the v2.2.0 tag) used by the
 # uFawkes suite and fawkes. Replaces image-build.yml + image-release.yml.
+# Releases up to v3.2.0 stay at ghcr.io/paruff; later ones go to ghcr.io/ufawkes.
 #
 #   PR / push to main (image paths): build ai natively on amd64 + arm64, verify
 #     it offline (ai contains every core tool), Trivy report-only.
@@ -18,7 +19,7 @@
 #
 # Verify a published image (cosign v3+: the signatures are OCI referrers,
 # which cosign v2 reports as "no signatures found"):
-#   cosign verify ghcr.io/paruff/fawkes-space@<digest> \
+#   cosign verify ghcr.io/ufawkes/fawkes-space@<digest> \
 #     --certificate-identity-regexp '^https://github.com/(uFawkes|paruff)/uFawkesAI/' \
 #     --certificate-oidc-issuer https://token.actions.githubusercontent.com
 
@@ -64,7 +65,7 @@ concurrency:
   cancel-in-progress: ${{ !startsWith(github.ref, 'refs/tags/') }}
 
 env:
-  REGISTRY: ghcr.io/paruff
+  REGISTRY: ghcr.io/ufawkes
 
 jobs:
   verify:
@@ -390,7 +391,7 @@ jobs:
       packages: read # a first GHCR publish is private until made public
     container:
       # `env` is not available in jobs.<id>.container, hence the literal path.
-      image: ghcr.io/paruff/fawkes-space:${{ needs.publish.outputs.version }}
+      image: ghcr.io/ufawkes/fawkes-space:${{ needs.publish.outputs.version }}
       credentials:
         username: ${{ github.actor }}
         password: ${{ secrets.GITHUB_TOKEN }}
