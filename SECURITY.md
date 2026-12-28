@@ -4,7 +4,7 @@
 
 | Version             | Supported |
 | ------------------- | --------- |
-| Latest release (see [Releases](https://github.com/paruff/uFawkesAI/releases/latest)) and `main` | ✅ |
+| Latest release (see [Releases](https://github.com/uFawkes/uFawkesAI/releases/latest)) and `main` | ✅ |
 | Older releases      | ❌        |
 
 ## Reporting a Vulnerability
@@ -37,7 +37,7 @@ and provenance. Verify with cosign v3 or later (v2 reports "no signatures found"
 
 ```bash
 cosign verify ghcr.io/paruff/fawkes-space@<digest> \
-  --certificate-identity-regexp '^https://github.com/paruff/uFawkesAI/' \
+  --certificate-identity-regexp '^https://github.com/(uFawkes|paruff)/uFawkesAI/' \
   --certificate-oidc-issuer https://token.actions.githubusercontent.com
 ```
 
