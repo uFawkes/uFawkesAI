@@ -1,10 +1,13 @@
 ---
 change: dora-schema-copy
-status: draft            # draft → accepted (Product Owner) | rejected
+status: accepted         # draft → accepted (Product Owner) | rejected
 author: ufawkes-bot@users.noreply.github.com
 origin: ticket           # idea | ticket | incident | review
 ticket: uFawkes/uFawkes.dev#232
 created: 2026-12-27
+approved_by: philruff@macbookair.lan
+approved_at: 2026-12-28
+approved_sha: 1dd1f6e
 ---
 # Intent: Bring the deployment event schema copy up to uFawkesObs 1.1.0
 
