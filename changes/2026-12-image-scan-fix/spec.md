@@ -1,7 +1,10 @@
 ---
 change: image-scan-fix
-status: draft
+status: approved
 author: ufawkes-bot@users.noreply.github.com
+approved_by: philruff@macbookair.lan
+approved_at: 2026-12-28
+approved_sha: 5773148
 ---
 # Clear the image scan findings of 2026-12-28: spec
 
