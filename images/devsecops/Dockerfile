@@ -7,11 +7,11 @@
 # downloaded tool pinned by SHA-256 in tools.lock.json, Python deps
 # hash-locked, Node deps from package-lock.json.
 
-ARG APT_SNAPSHOT=20261220T000000Z
+ARG APT_SNAPSHOT=20261228T000000Z
 
 # ── base: Debian pinned to an apt snapshot ─────────────────────────────────
 # Digest pinned in FROM itself so Dependabot's docker updater can bump it.
-FROM docker.io/library/debian:trixie-slim@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0 AS base
+FROM docker.io/library/debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 AS base
 ARG APT_SNAPSHOT
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 # The snapshot date fixes every apt package version, so per-package pins
@@ -46,13 +46,10 @@ ENV LANG=C.UTF-8 \
     UV_NO_CACHE=1 \
     UV_PYTHON_DOWNLOADS=never
 # safe.directory: CI checkouts are owned by a different UID than the container user.
-# zlib1g is named so apt upgrades the base image's copy to the security fix (CVE-2026-85091);
-# drop it once the base digest above already carries 1.3.1-1+deb13u1.
-# Likewise libzstd1 (CVE-2026-124851): drop it once the base carries 1.5.7+dfsg-1+deb13u1.
 # hadolint ignore=DL3008
 RUN apt-get update \
  && apt-get install -y --no-install-recommends \
-      bash ca-certificates curl git make openssh-client python3 xz-utils zlib1g libzstd1 \
+      bash ca-certificates curl git make openssh-client python3 xz-utils \
  && rm -rf /var/lib/apt/lists/* \
  && git config --system --add safe.directory '*'
 
