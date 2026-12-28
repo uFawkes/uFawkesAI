@@ -1,7 +1,10 @@
 ---
 change: dora-schema-copy
-status: draft
+status: approved
 author: ufawkes-bot@users.noreply.github.com
+approved_by: philruff@macbookair.lan
+approved_at: 2026-12-28
+approved_sha: 57c6232
 ---
 # Bring the deployment event schema copy up to uFawkesObs 1.1.0: plan
 
