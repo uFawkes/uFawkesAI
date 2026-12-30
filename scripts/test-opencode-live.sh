@@ -10,7 +10,7 @@ command -v opencode > /dev/null || {
   echo "SKIP: opencode not installed"
   exit 0
 }
-opencode auth list 2> /dev/null | grep -q . || {
+grep -q . < <(opencode auth list 2> /dev/null) || {
   echo "SKIP: no provider configured"
   exit 0
 }

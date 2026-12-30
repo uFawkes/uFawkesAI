@@ -24,11 +24,12 @@ git push origin main
 
 # 3. uFawkesAI: roll the shared devcontainer back to the previous release.
 #    .github/workflows/build-cde-space-image.yml publishes
-#    ghcr.io/paruff/fawkes-space* on every v<semver> tag, so a rollback
-#    re-points the moving tags (X.Y.Z / X.Y / X / latest) to the previous
-#    digest. Consumers pinned by digest are unaffected — tell them which
-#    digest to move back to. Verify with cosign v3 or later:
-cosign verify ghcr.io/paruff/fawkes-space@sha256:<previous-digest>
+#    ghcr.io/ufawkes/fawkes-space* on every v<semver> tag (releases up to 3.2.0
+#    are at ghcr.io/paruff), so a rollback re-points the moving tags (X.Y.Z /
+#    X.Y / X / latest) to the previous digest. Consumers pinned by digest are
+#    unaffected — tell them which digest to move back to. Verify with cosign v3
+#    or later:
+cosign verify ghcr.io/ufawkes/fawkes-space@sha256:<previous-digest>
 
 # 4. Verify error rate normalising in error monitoring (Sentry / etc.)
 ```

@@ -32,11 +32,12 @@ Severity targets after triage:
 
 ## Verify the signed image
 
-Every `ghcr.io/paruff/fawkes-space` digest is signed keyless from this repository's CI (GitHub OIDC) and ships an SBOM
-and provenance. Verify with cosign v3 or later (v2 reports "no signatures found"):
+Every `ghcr.io/ufawkes/fawkes-space` digest is signed keyless from this repository's CI (GitHub OIDC) and ships an SBOM
+and provenance. Verify with cosign v3 or later (v2 reports "no signatures found").
+Releases up to 3.2.0 are at `ghcr.io/paruff/fawkes-space`:
 
 ```bash
-cosign verify ghcr.io/paruff/fawkes-space@<digest> \
+cosign verify ghcr.io/ufawkes/fawkes-space@<digest> \
   --certificate-identity-regexp '^https://github.com/(uFawkes|paruff)/uFawkesAI/' \
   --certificate-oidc-issuer https://token.actions.githubusercontent.com
 ```

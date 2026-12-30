@@ -34,7 +34,7 @@ jobs:
     container:
       # Same release as .devcontainer/devcontainer.json (checked below), pinned by
       # digest so the job runs the same bytes every time (ci-pipeline R1).
-      image: ghcr.io/paruff/fawkes-space:2.2.0@sha256:f5d07e71c3d471e46d1825bd7dcfabec640dfa31801dbf94c48465bd5d4caf70
+      image: ghcr.io/ufawkes/fawkes-space:3.3.0@sha256:6fed13b82afcc191f0fe919b7d546b0366b2868263ed33d06f90175e7b35dc9e
       credentials:
         username: ${{ github.actor }}
         password: ${{ secrets.GITHUB_TOKEN }}
@@ -52,7 +52,7 @@ jobs:
       - name: The devcontainer pins the image this job runs in
         run: |
           pinned=$(jq -r '.image' .devcontainer/devcontainer.json)
-          [ "$pinned" = "ghcr.io/paruff/fawkes-space:2.2.0@sha256:f5d07e71c3d471e46d1825bd7dcfabec640dfa31801dbf94c48465bd5d4caf70" ] \
+          [ "$pinned" = "ghcr.io/ufawkes/fawkes-space:3.3.0@sha256:6fed13b82afcc191f0fe919b7d546b0366b2868263ed33d06f90175e7b35dc9e" ] \
             || { echo "devcontainer.json pins $pinned; update this workflow's container image (tag and digest)" >&2; exit 1; }
       - name: Make a fresh copy of the template
         run: |
