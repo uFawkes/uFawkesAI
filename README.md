@@ -67,7 +67,7 @@ Stage 6 is partial: the loop back into `intent.md` is manual today.
 | Subagents | `.agents/agents/` (four agents: planner, builder, verifier, operator) |
 | Evals | `.agents/evals/`, run by `agent-config-ci.yml` |
 | `REVIEW.md` | `REVIEW.md`; applied locally by the `review-local` command |
-| Sandbox | `.devcontainer/devcontainer.json` using `ghcr.io/paruff/fawkes-space` (non-root) |
+| Sandbox | `.devcontainer/devcontainer.json` using `ghcr.io/ufawkes/fawkes-space` (non-root) |
 
 ## Container images
 
@@ -75,8 +75,10 @@ Built, signed (cosign, keyless) and published by `build-cde-space-image.yml` on 
 
 | Image                      | Use                                                                          |
 | -------------------------- | ---------------------------------------------------------------------------- |
-| `ghcr.io/paruff/fawkes-space` | The devcontainer: core + Claude Code, OpenCode, Codex, Gemini CLI, language servers, qmd |
-| `ghcr.io/paruff/fawkes-core`  | Linters, secret/vuln/SAST scanners and pre-commit only                       |
+| `ghcr.io/ufawkes/fawkes-space` | The devcontainer: core + Claude Code, OpenCode, Codex, Gemini CLI, language servers, qmd |
+| `ghcr.io/ufawkes/fawkes-core` | Linters, secret/vuln/SAST scanners and pre-commit only                       |
+
+Releases up to 3.2.0 stay at `ghcr.io/paruff`; later ones are at `ghcr.io/ufawkes`.
 
 The devcontainer's base layer is the same package under the tag `base-X.Y.Z`.
 Tags: `X.Y.Z`, `X.Y`, `X`, `latest`. Pin a version or digest from the Releases page and verify with

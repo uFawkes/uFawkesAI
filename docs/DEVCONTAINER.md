@@ -8,8 +8,9 @@ with a consistent environment and no manual machine setup.
 
 ## What the dev container provides
 
-- Image: `ghcr.io/paruff/fawkes-space` (built from `.devcontainer/Dockerfile` on
-  the `fawkes-space-ai` image; see `images/devsecops/` and
+- Image: `ghcr.io/ufawkes/fawkes-space` (built from `.devcontainer/Dockerfile` on
+  the `fawkes-space-ai` image; releases up to 3.2.0 are at
+  `ghcr.io/paruff/fawkes-space`; see `images/devsecops/` and
   `git show v2.2.0:docs/ai-sdlc/devsecops-image/spec.md`), user `dev`, zsh
 - Agent harnesses: Claude Code, OpenCode, Codex and Gemini CLI, with the
   Superpowers and qmd skills, the four uFawkesAI agents and the language servers

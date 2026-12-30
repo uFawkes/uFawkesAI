@@ -29,7 +29,7 @@ if [ ! -f "$wf" ]; then
 else
   grep -q 'REVIEW\.md' "$wf" || miss "$wf does not read REVIEW.md"
   grep -qE 'ANTHROPIC_API_KEY' "$wf" || miss "$wf does not check ANTHROPIC_API_KEY"
-  if grep -vE '^\s*#' "$wf" | grep -qE 'gh pr (merge|review)'; then
+  if grep -qE 'gh pr (merge|review)' < <(grep -vE '^\s*#' "$wf"); then
     miss "$wf approves or merges"
   fi
 fi
