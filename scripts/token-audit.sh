@@ -136,9 +136,9 @@ if command -v find &> /dev/null; then
     -not -name '*.lock' -not -name 'package-lock.json' \
     -type f -printf '%s %p\n' 2> /dev/null \
     | sort -rn | head -10 | while read -r size path; do
-    tokens=$((size / 4))
-    printf "  %7d tokens  %s\n" "$tokens" "$path"
-  done
+      tokens=$((size / 4))
+      printf "  %7d tokens  %s\n" "$tokens" "$path"
+    done
 fi
 
 echo ""
