@@ -161,7 +161,7 @@
     {
       "name": "hadolint",
       "variant": "core",
-      "version": "2.17.0",
+      "version": "2.18.0",
       "source": {
         "github": "hadolint/hadolint",
         "tag": "v{version}"
@@ -175,8 +175,8 @@
       "format": "binary",
       "version_cmd": "hadolint --version",
       "sha256": {
-        "amd64": "f6b18723466c74b16396a3d9a7018a7822592978a7246ddb6f4e2de1357706b3",
-        "arm64": "10253e832d05a2a0abeae267260d2b046517b7e6249340f55672b6eb300f6ecf"
+        "amd64": "5b4c1223c8490760ac79cc6993233a265c6f939ebd76c6abe86b4780b4753c68",
+        "arm64": "61f3c19cecbc4f68966210e2af62add08648b7d321ef60e92f3710b8834cce3f"
       }
     },
     {
@@ -375,7 +375,7 @@
     {
       "name": "osv-scanner",
       "variant": "core",
-      "version": "2.8.0",
+      "version": "2.8.1",
       "source": {
         "github": "google/osv-scanner",
         "tag": "v{version}"
@@ -389,8 +389,8 @@
       "format": "binary",
       "version_cmd": "osv-scanner --version",
       "sha256": {
-        "amd64": "8ef2f8645e489d8801cfa658c6e7baca2a51e8972170a09e80bedd4ccb768494",
-        "arm64": "ec0fa80a543d7d932b9dbc2e8dab5ccf683a10ca236dde51070509bb04a43f63"
+        "amd64": "57f5f728d1d2e5fe74c38e9e900d3ce707316b206360cfc3a798eb997d183b1f",
+        "arm64": "883a9bd165b837e92a745ec87d7a307d663420009f553d1a78415a399a7d63fc"
       }
     },
     {
@@ -420,7 +420,7 @@
     {
       "name": "opencode",
       "variant": "ai",
-      "version": "2.6.5",
+      "version": "2.6.7",
       "source": {
         "github": "anomalyco/opencode",
         "tag": "v{version}",
@@ -439,8 +439,8 @@
       ],
       "version_cmd": "opencode --version",
       "sha256": {
-        "amd64": "cf5c94301005eb2691aa526a1fb5f2295ad87cea960b8c10af1efa3e0857c668",
-        "arm64": "4e0eff937a94ea45a354ad91b8de361893e339b6dd8ee75551f2f4ced71bcb00"
+        "amd64": "528ca8f31e1260ac12e3a1898227637fec5254fd0286f0b56dbe740b8ba87217",
+        "arm64": "0dfa90d9c80b232d017b6d14432306e47ed491eb9e99efdf2a8c2b4e261ee184"
       }
     },
     {
