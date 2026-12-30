@@ -22,3 +22,11 @@ approved_sha: 29a0c07
 - R4: Pre-flight passes on the pull request, with its release match on, and `cosign verify` accepts the pinned `ufawkes-ci` digest.
 - R5: the live acceptance workflow, started on the branch, passes on the new image: the template, all four harnesses, the unit tests and the hooks.
 - R6: a search for `ghcr.io/paruff` finds only `AGENTS.md`, history, test data and the lines about releases up to 3.2.0.
+
+## Added after the approval
+
+The owner approved the steps above in uFawkes/uFawkesAI#454, before the code was written. Building them needed one step more:
+
+6. Give `grep` its input directly on eight lines in five scripts (`check-agents.sh`, `check-review-md.sh`, `check-secret-detection.sh`, `test-check-secret-detection.sh`, `test-opencode-live.sh`). ShellCheck 0.12 in the new image reports SC2337 there, so Pre-flight can't pass (R4) without it: under `pipefail`, `cmd | grep -q` can fail although it matched. What each script accepts and refuses doesn't change.
+
+`.agents/README.md` and `.devcontainer/Dockerfile` also get the new address, because the search in R6 covers them.
