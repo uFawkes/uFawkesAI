@@ -1,10 +1,13 @@
 ---
 change: pipe-3-1-2
-status: draft            # draft → accepted (Product Owner) | rejected
+status: accepted         # draft → accepted (Product Owner) | rejected
 author: ufawkes-bot@users.noreply.github.com
 origin: ticket           # idea | ticket | incident | review
 ticket:                  # PROJ-123 if the project uses Jira
 created: 2026-12-28
+approved_by: philruff@macbookair.lan
+approved_at: 2026-12-30
+approved_sha: 5451e04
 ---
 # Intent: Move to the released uFawkesPipe v3.1.2 and the uFawkes images
 
