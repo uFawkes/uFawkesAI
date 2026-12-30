@@ -5,6 +5,19 @@ All notable changes to uFawkesAI will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.3.1](https://github.com/uFawkes/uFawkesAI/compare/v3.3.0...v3.3.1) (2026-12-30)
+
+
+### Docs
+
+* **agents:** point repo references at the uFawkes org ([#447](https://github.com/uFawkes/uFawkesAI/issues/447)) ([297f987](https://github.com/uFawkes/uFawkesAI/commit/297f9872f4fe1f48ca54d577c228897a20887bc8))
+* **ci:** propose the move to uFawkesPipe v3.1.2 and the uFawkes images ([#454](https://github.com/uFawkes/uFawkesAI/issues/454)) ([1e66660](https://github.com/uFawkes/uFawkesAI/commit/1e6666003b202229cbf4bc442e74133e77f9744c))
+
+
+### Chores
+
+* **image:** bump locked toolchain (2026-12-28) ([#443](https://github.com/uFawkes/uFawkesAI/issues/443)) ([d768f7e](https://github.com/uFawkes/uFawkesAI/commit/d768f7e7551bd040330bba9b0be95285ff585bd5))
+
 ## [3.3.0](https://github.com/uFawkes/uFawkesAI/compare/v3.2.0...v3.3.0) (2026-12-28)
 
 
