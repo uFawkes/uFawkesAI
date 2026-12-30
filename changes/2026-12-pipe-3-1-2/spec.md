@@ -1,7 +1,10 @@
 ---
 change: pipe-3-1-2
-status: draft
+status: approved
 author: ufawkes-bot@users.noreply.github.com
+approved_by: philruff@macbookair.lan
+approved_at: 2026-12-30
+approved_sha: 5f4e8a0
 ---
 # Move to the released uFawkesPipe v3.1.2 and the uFawkes images: spec
 
